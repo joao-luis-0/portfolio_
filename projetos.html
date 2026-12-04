@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Projetos acadêmicos de João Luís Carvalho Souza na ETEC e na Fatec.">
+    <title>Projetos | João Luís</title>
+    <link rel="stylesheet" href="style/style.css">
+</head>
+<body>
+    <a href="#conteudo" class="skip-link">Pular para o conteúdo</a>
+    <header class="header">
+        <nav class="nav container" aria-label="Navegação principal">
+            <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">JL</span><span>João Luís</span></a>
+            <ul class="menu">
+                <li><a href="index.html">Início</a></li>
+                <li><a href="curriculo.html">Currículo</a></li>
+                <li><a href="projetos.html" aria-current="page">Projetos</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main id="conteudo" class="container page-main">
+        <header class="intro-section">
+            <hgroup>
+                <h1>Projetos</h1>
+                <p>Projetos desenvolvidos na ETEC e na Fatec, com as tecnologias utilizadas e minhas contribuições em cada equipe.</p>
+            </hgroup>
+        </header>
+
+        <section aria-label="Lista de projetos">
+            <div class="filter">
+                <label for="filtro">Filtrar por formação</label>
+                <select id="filtro">
+                    <option value="todos">Todos</option>
+                    <option value="tecnico">Técnico</option>
+                    <option value="graduacao">Graduação</option>
+                </select>
+            </div>
+            <div class="projetos-grid" id="listaProjetos">
+                <article class="projeto-card" id="scanview" data-categoria="tecnico">
+                    <span class="semestre-badge">Técnico · 2024</span>
+                    <h2>ScanViewTCC — Controle de Acesso a Laboratórios Escolares</h2>
+
+                    <p class="projeto-meta">
+                        <span>Parceria:</span> Etec São José dos Campos
+                    </p>
+
+                    <p class="projeto-meta">
+                        <span>Tipo de sistema:</span> Web + Aplicativo Mobile + Hardware (Arduino)
+                    </p>
+
+                    <details class="projeto-details">
+                        <summary>Ver detalhes do projeto</summary>
+                        <div class="details-content">
+
+                            <section class="details-block">
+                                <h3>Problema</h3>
+                                <p>
+                                    O laboratório de informática da ETEC não registrava entradas e saídas, e os defeitos
+                                    nos computadores eram relatados verbalmente. Isso dificultava o acompanhamento
+                                    do uso dos equipamentos e das ocorrências de manutenção.
+                                </p>
+                            </section>
+
+                            <section class="details-block">
+                                <h3>Solução</h3>
+                                <p>
+                                    Desenvolvemos um portal web para gerenciar equipamentos, um aplicativo para
+                                    monitoramento em tempo real e um dispositivo Arduino com sensores de presença
+                                    para registrar entradas e saídas. Os registros eram armazenados no MySQL e
+                                    consultados no painel web, que exibia o histórico de acessos e relatórios de uso.
+                                </p>
+                            </section>
+
+                            <section class="details-block">
+                                <h3>Repositório</h3>
+                                <a href="https://github.com/ScanViewTCC" target="_blank" rel="noopener noreferrer"
+                                    class="btn-projeto">
+                                    Ver no GitHub
+                                </a>
+                            </section>
+
+                            <section class="details-block">
+                                <h3>Tecnologias utilizadas</h3>
+                                <ul>
+                                    <li><strong>HTML/CSS e JavaScript</strong> — Desenvolvimento do site web
+                                        (front-end)</li>
+                                    <li><strong>MySQL</strong> — Banco de dados para armazenamento de acessos e
+                                        usuários</li>
+                                    <li><strong>React Native</strong> — Desenvolvimento do aplicativo mobile</li>
+                                    <li><strong>Firebase</strong> — Autenticação e sincronização em tempo real no
+                                        app</li>
+                                    <li><strong>Arduino e C++</strong> — Programação do hardware de controle físico
+                                        de acesso</li>
+                                </ul>
+                            </section>
+
+                            <section class="details-block">
+                                <h3>Minhas contribuições</h3>
+                                <p>
+                                    Preparei o manual do usuário, os diagramas de casos de uso e o documento de
+                                    requisitos. No aplicativo, desenvolvi as telas de login, histórico de acessos
+                                    e notificações em React Native e integrei o Firebase Authentication para gerenciar
+                                    a sessão. Também contribuí para as páginas do portal em HTML, CSS e JavaScript.
+                                </p>
+                            </section>
+
+                            <section class="details-block">
+                                <h3>Competências técnicas</h3>
+                                <div>
+                                    <span class="skill-tag">HTML/CSS</span>
+                                    <span class="skill-tag">JavaScript</span>
+                                    <span class="skill-tag">MySQL</span>
+                                    <span class="skill-tag">React Native</span>
+                                    <span class="skill-tag">Firebase</span>
+                                    <span class="skill-tag">Arduino/C++</span>
+                                </div>
+
+                            </section>
+
+                            <section class="details-block">
+                                <h3>Competências comportamentais</h3>
+                                <ul>
+                                    <li>
+                                        <strong>Gestão de conflitos:</strong> Durante uma reunião da equipe, ajudei a resolver
+                                        uma divergência sobre a divisão de tarefas e a chegar a um acordo sobre
+                                        as responsabilidades.
+                                    </li>
+                                    <li>
+                                        <strong>Gestão de tempo:</strong> Organizei minhas atividades para conciliar
+                                        a documentação técnica com o desenvolvimento do aplicativo e do site
+                                        dentro dos prazos do projeto.
+                                    </li>
+                                </ul>
+                            </section>
+
+                        </div>
+                    </details>
+                </article>
+
+                <article class="projeto-card" id="censo" data-categoria="graduacao">
+                    <span class="semestre-badge">Graduação · 1º semestre</span>
+                    <h2>Análise do Censo de 2022</h2>
+
+                    <p class="projeto-meta">
+                        <span>Parceria:</span> FATEC SJC - Prof. Jessen Vidal — Professor Responsável:
+                        Fernando Masanori
+                    </p>
+
+                    <p class="projeto-meta">
+                        <span>Tipo de sistema:</span> Web
+                    </p>
+
+                    <details class="projeto-details">
+                        <summary>Ver detalhes do projeto</summary>
+                        <div class="details-content">
+
+                            <section class="details-block">
+                                <h3>Problema</h3>
+                                <p>
+                                    A Secretaria de Planejamento Urbano de São José dos Campos precisava transformar
+                                    os dados do Censo Demográfico em informações que pudessem apoiar a gestão municipal.
+                                </p>
+                            </section>
+
+                            <section class="details-block">
+                                <h3>Solução</h3>
+                                <p>
+                                    A equipe analisou os dados do Censo de 2022 para São José dos Campos, com atenção
+                                    à população de 15 a 29 anos. Os resultados foram apresentados em gráficos no site do projeto.
+                                </p>
+                            </section>
+
+                            <section class="details-block">
+                                <h3>Repositório</h3>
+                                <a href="https://github.com/koitech-API/Documentos.git" target="_blank"
+                                    rel="noopener noreferrer" class="btn-projeto">
+                                    Ver no GitHub
+                                </a>
+                            </section>
+
+                            <section class="details-block">
+                                <h3>Tecnologias utilizadas</h3>
+                                <ul>
+                                    <li><strong>HTML/CSS e JavaScript</strong> — Desenvolvimento do front-end do
+                                        site</li>
+                                    <li><strong>Python</strong> — Análise e tratamento dos dados do censo</li>
+                                    <li><strong>Flask</strong> — Back-end e exposição das rotas da API</li>
+                                    <li><strong>Pandas e NumPy</strong> — Manipulação e processamento dos dados
+                                        brutos</li>
+                                    <li><strong>Matplotlib</strong> — Geração de gráficos e visualizações
+                                        estatísticas</li>
+                                    <li><strong>Google Colab</strong> — Ambiente de análise exploratória dos dados
+                                    </li>
+                                </ul>
+                            </section>
+
+                            <section class="details-block">
+                                <h3>Minhas contribuições</h3>
+                                <p>
+                                    Contribuí no front-end e no back-end. Usei o Google Colab para explorar os dados do
+                                    IBGE, tratei os dados em Python com Pandas e NumPy e criei gráficos com Matplotlib
+                                    para facilitar a interpretação dos resultados.
+                                </p>
+                            </section>
+
+                            <section class="details-block">
+                                <h3>Competências técnicas</h3>
+                                <div>
+                                    <span class="skill-tag">HTML/CSS</span>
+                                    <span class="skill-tag">JavaScript</span>
+                                    <span class="skill-tag">Python</span>
+                                    <span class="skill-tag">Flask</span>
+                                    <span class="skill-tag">Pandas/NumPy</span>
+                                    <span class="skill-tag">Matplotlib</span>
+                                </div>
+                            </section>
+
+                            <section class="details-block">
+                                <h3>Competências comportamentais</h3>
+                                <ul>
+                                    <li>Pensamento analítico: Um dos desafios do projeto foi transformar grandes
+                                        volumes de dados em informações compreensíveis. Para isso, analisei os
+                                        resultados obtidos e utilizei o Matplotlib para criar visualizações
+                                        estatísticas que facilitassem a interpretação dos dados.</li>
+
+                                    <li>Adaptabilidade: Ao longo do projeto, foi necessário aprender e utilizar
+                                        ferramentas como Flask e bibliotecas de análise de dados em Python. Busquei
+                                        documentação e materiais de apoio para me adaptar às tecnologias e
+                                        contribuir para o desenvolvimento da solução.</li>
+                                </ul>
+                            </section>
+
+                        </div>
+                    </details>
+                </article>
+
+                <article class="projeto-card" id="normas" data-categoria="graduacao">
+                    <span class="semestre-badge">Graduação · 2º semestre</span>
+                    <h2>Plataforma de Normas Aeronáuticas</h2>
+
+                    <p class="projeto-meta">
+                        <span>Parceria:</span> AKAER / FATEC SJC - Prof. Jessen Vidal — Professor
+                        Responsável: Cláudio Etelvino de Lima
+                    </p>
+
+                    <p class="projeto-meta">
+                        <span>Tipo de sistema:</span> Web
+                    </p>
+
+                    <details class="projeto-details">
+                        <summary>Ver detalhes do projeto</summary>
+                        <div class="details-content">
+
+                            <section class="details-block">
+                                <h3>Problema</h3>
+                                <p>
+                                    A equipe de engenharia da AKAER precisava consultar diferentes normas técnicas
+                                    em seus projetos. A busca pelas normas aplicáveis era demorada e pouco estruturada.
+                                </p>
+                            </section>
+
+                            <section class="details-block">
+                                <h3>Solução</h3>
+                                <p>
+                                    Propusemos uma plataforma para registrar, classificar e consultar normas técnicas.
+                                    A busca e a rastreabilidade foram previstas para facilitar a localização das normas.
+                                </p>
+                            </section>
+
+                            <section class="details-block">
+                                <h3>Repositório</h3>
+                                <a href="https://github.com/KoiTech-Aero" target="_blank" rel="noopener noreferrer"
+                                    class="btn-projeto">
+                                    Ver no GitHub
+                                </a>
+                            </section>
+
+                            <section class="details-block">
+                                <h3>Tecnologias utilizadas</h3>
+                                <ul>
+                                    <li><strong>HTML/CSS e JavaScript</strong> — Desenvolvimento do front-end</li>
+                                    <li><strong>TypeScript</strong> — Tipagem estática no back-end</li>
+                                    <li><strong>Fastify</strong> — Framework HTTP para criação das rotas da API REST
+                                    </li>
+                                    <li><strong>Prisma ORM</strong> — Mapeamento objeto-relacional e migrations do
+                                        banco</li>
+                                    <li><strong>MySQL</strong> — Banco de dados relacional para armazenamento das
+                                        normas</li>
+                                    <li><strong>Node.js</strong> — Ambiente de execução do servidor</li>
+                                    <li><strong>Docker</strong> — Containerização do ambiente de desenvolvimento
+                                    </li>
+                                </ul>
+                            </section>
+
+                            <section class="details-block">
+                                <h3>Minhas contribuições</h3>
+                                <p>
+                                    Contribuí para o desenvolvimento do front-end e a integração com as rotas da API.
+                                    Fiz testes e ajustes para verificar a troca de informações entre a interface e o servidor.
+                                </p>
+                            </section>
+
+                            <section class="details-block">
+                                <h3>Competências técnicas</h3>
+                                <div>
+                                    <span class="skill-tag">HTML/CSS</span>
+                                    <span class="skill-tag">JavaScript</span>
+                                    <span class="skill-tag">TypeScript</span>
+                                    <span class="skill-tag">Fastify</span>
+                                    <span class="skill-tag">Prisma ORM</span>
+                                    <span class="skill-tag">MySQL</span>
+                                    <span class="skill-tag">Docker</span>
+                                </div>
+                            </section>
+
+                            <section class="details-block">
+                                <h3>Competências comportamentais</h3>
+                                <ul>
+                                    <li><strong>Resolução de problemas:</strong> Testei e ajustei a integração entre o
+                                        front-end e o servidor para verificar se a interface recebia os dados esperados.
+                                    </li>
+
+                                    <li><strong>Gestão de tempo:</strong> Conciliei as provas da faculdade com os prazos
+                                        de cada sprint para entregar as funcionalidades previstas.</li>
+                                </ul>
+                            </section>
+
+                        </div>
+                    </details>
+                </article>
+
+                <article class="projeto-card" id="newelog" data-categoria="graduacao">
+                    <span class="semestre-badge">Graduação 3º semestre</span>
+                    <h2>Newelog — Gestão de Frotas</h2>
+
+                    <p class="projeto-meta">
+                        <span>Parceria:</span> NEWELOG / FATEC SJC
+                    </p>
+                    <p class="projeto-meta">
+                        <span>Tipo de sistema:</span> Plataforma web com serviços de back-end
+                    </p>
+
+                    <details class="projeto-details">
+                        <summary>Ver detalhes do projeto</summary>
+                        <div class="details-content">
+                            <section class="details-block">
+                                <h3>Problema</h3>
+                                <p>
+                                    A gestão de frotas exige organizar informações sobre motoristas,
+                                    manifestos e indicadores de desempenho. Também é necessário
+                                    controlar o acesso ao sistema e facilitar a localização dos usuários cadastrados.
+                                </p>
+                            </section>
+
+                            <section class="details-block">
+                                <h3>Solução</h3>
+                                <p>
+                                    Desenvolvemos uma plataforma web com funcionalidades para gestão de frotas,
+                                    consulta de motoristas, importação de dados e acompanhamento de indicadores.
+                                    O sistema conta com autenticação e permissões por perfil,
+                                    além de serviços de back-end para atender às funcionalidades da aplicação.
+                                </p>
+                            </section>
+
+                            <section class="details-block">
+                                <h3>Tecnologias utilizadas</h3>
+                                <ul>
+                                    <li><strong>React e TypeScript</strong> — Desenvolvimento da interface web.</li>
+                                    <li><strong>CSS Modules</strong> — Estilização dos componentes e páginas.</li>
+                                    <li><strong>Vite</strong> — Execução e geração da versão de produção do front-end.</li>
+                                    <li><strong>Java e Spring Boot</strong> — Desenvolvimento dos serviços de back-end.</li>
+                                    <li><strong>JWT</strong> — Autenticação das requisições à API.</li>
+                                    <li><strong>Git e GitHub</strong> — Versionamento e colaboração por branches e pull requests.</li>
+                                </ul>
+                            </section>
+
+                            <section class="details-block">
+                                <h3>Minhas contribuições</h3>
+                                <p>
+                                    Atuei na funcionalidade de listagem e busca de usuários.
+                                    No back-end, implementei o endpoint para consultar usuários por nome ou e-mail
+                                    e filtrar por perfil. No front-end, desenvolvi a tela de usuários,
+                                    integrei a busca à API e incluí o acesso no menu para o perfil gestor.
+                                    Também validei a busca parcial, a combinação de filtros, os resultados vazios
+                                    e a restrição de acesso para operadores.
+                                </p>
+                            </section>
+
+                            <section class="details-block">
+                                <h3>Competências técnicas</h3>
+                                <div>
+                                    <span class="skill-tag">React</span>
+                                    <span class="skill-tag">TypeScript</span>
+                                    <span class="skill-tag">Java</span>
+                                    <span class="skill-tag">Spring Boot</span>
+                                    <span class="skill-tag">Integração com API REST</span>
+                                    <span class="skill-tag">Validação de permissões</span>
+                                    <span class="skill-tag">Git e GitHub</span>
+                                </div>
+                            </section>
+
+                            <section class="details-block">
+                                <h3>Competências comportamentais</h3>
+                                <ul>
+                                    <li><strong>Colaboração:</strong> Alinhei a tela de usuários com o colega
+                                        responsável pelo cadastro, para permitir a integração das funcionalidades.</li>
+                                    <li><strong>Organização:</strong> Dividi a implementação entre as tarefas
+                                        de back-end, front-end e validação, com commits por tarefa.</li>
+                                    <li><strong>Resolução de problemas:</strong> Verifiquei os resultados das buscas
+                                        e as permissões de acesso para identificar e corrigir falhas.</li>
+                                </ul>
+                            </section>
+                        </div>
+                    </details>
+                </article>
+            </div>
+        </section>
+    </main>
+    <footer class="footer">
+        <div class="container footer-inner">
+            <span>João Luís Carvalho Souza</span>
+            <nav class="footer-links" aria-label="Redes profissionais">
+                <a href="https://github.com/joao-luis-0" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <a href="https://www.linkedin.com/in/joão-luis--" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            </nav>
+        </div>
+    </footer>
+    <script src="js/script.js" defer></script>
+</body>
+</html>
